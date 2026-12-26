@@ -8,3 +8,12 @@ app = FastAPI(
 @app.get("/")
 def get_root():
     return "This is an fastapi application"
+
+
+
+@app.get("/health")
+def health_Check():
+    return {
+        "status" : "healthy",
+        "message" : "Secure LLM API is running"
+    }
