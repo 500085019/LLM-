@@ -1,9 +1,10 @@
 from fastapi import FastAPI
-
-
+from app.router.router import router as ai_route
 app = FastAPI(
     description="this is the fastapi secure llm"
 )
+
+app.include_router(ai_route)
 
 @app.get("/")
 def get_root():

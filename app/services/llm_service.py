@@ -1,6 +1,6 @@
 from google import genai
 from app.core.config import GEMINI_API_KEY
-from google import types
+from google.genai import types # type: ignore
 
 
 client = genai.Client(api_key=GEMINI_API_KEY)
