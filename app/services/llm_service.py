@@ -23,6 +23,7 @@ Your responsibilities:
 
 def generate_response(question:str):
     try:
+        client = genai.Client(api_key=GEMINI_API_KEY)
         response = client.models.generate_content(
             model = MODEL_NAME,
             contents = question,
